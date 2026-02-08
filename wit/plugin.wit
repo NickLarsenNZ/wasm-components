@@ -1,0 +1,5 @@
+package example:plugin;
+
+world my-world {
+    export hello-world: func() -> string;
+}

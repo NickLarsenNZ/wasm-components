@@ -1,0 +1,9 @@
+[package]
+name = "wasm-component-host"
+version = "0.0.1"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.49.0", features = ["full"] }
+wasmtime = { version = "41.0.3", features = ["component-model", "async"] }
+wasmtime-wasi = "41.0.3"
